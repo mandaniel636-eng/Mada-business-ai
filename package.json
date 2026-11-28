@@ -1,0 +1,12 @@
+{
+  "name": "mada-business-ai",
+  "version": "1.0.0",
+  "description": "Plateforme IA pour Madagascar",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
