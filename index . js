@@ -1,0 +1,21 @@
+const express = require("express");
+const app = express();
+
+app.use(express.json());
+
+app.get("/", (req, res) => {
+  res.send("Bienvenue sur MADA BUSINESS AI !");
+});
+
+app.get("/api/status", (req, res) => {
+  res.json({
+    status: "online",
+    platform: "MADA BUSINESS AI"
+  });
+});
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log("MADA BUSINESS AI démarre sur le port " + PORT);
+});
